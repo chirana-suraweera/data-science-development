@@ -13,7 +13,7 @@ Python is a high-level, interpreted, general-purpose programming language. It is
 - Scientific Computing
 - Software Development
 
-### Popular Python libraries
+### Popular Python libraries ---
 
 | Library | Main Purpose |
 |---|---|
